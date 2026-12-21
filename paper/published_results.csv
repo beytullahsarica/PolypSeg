@@ -1,0 +1,20 @@
+method,paper,venue_year,protocol,Kvasir,ClinicDB,ColonDB,ETIS,CVC300,unseen_mean,params_M,source,note,encoder,input_px,cite
+PraNet,Fan et al.,MICCAI 2020,same,0.898,0.899,0.709,0.628,0.871,0.736,32.6,PraNet pdf p6-7 Tables 1-2,original paper; single run,Res2Net-50,352,fan2020pranet
+Polyp-PVT,Dong et al.,CAAI AIR 2023,same,0.917,0.937,0.808,0.787,0.900,0.832,25.1,Polyp-PVT pdf p8 Tables IV-V; p10 Table VII,single run; SD over images in Table VII,PVTv2-B2,352,dong2023polyppvt
+BPSI (Polyp-PVT),Li and Zhang,IEEE Access 2026,same,0.938,0.947,0.832,0.826,0.923,0.860,25.1,BPSI pdf p11 Table 4; params p17 Table 15,10% of the 1450 training images held out for validation; 3 seeds in its Table 8,PVTv2-B2,352,li2026bpsi
+SAM2-UNet,Xiong et al.,Vis. Intell. 2026,same,0.928,0.907,0.808,0.796,0.894,0.833,>214,SAM2-UNet pdf p7 Table 8; same values in Vis. Intell. 2026 Table 6 (checked 2026-12-18),SAM2 Hiera-L encoder; 20 epochs; multi-scale training,SAM2 Hiera-L (frozen) + adapters,352,xiong2024sam2unet
+Polyp-Mamba (Xu),Xu et al.,MICCAI 2024,same,0.940,0.949,0.829,0.825,0.921,0.858,,Polyp-Mamba pdf p6-7 Tables 1-2,224 px input; file is the MICCAI paper (not Information Fusion),VMamba (VSS blocks),224,xu2024polypmamba
+Polyp-Mamba (Zhu),Zhu et al.,Inf. Fusion 2025,same,0.919,0.941,0.791,0.756,0.906,0.818,49.5,Polyp-Mamba InfFus pdf text p6 (Dice per set); params text p9,DCT multi-frequency + gated selection; unseen_mean = mean of the three reported values (0.8177),n/r,384,zhu2025polypmamba
+SAM-Mamba,Dutta et al.,WACV 2025,same,0.924,0.942,0.853,0.848,0.920,0.874,103,SAM-Mamba pdf p6-7 Tables 1-3,SAM ViT encoder + Mamba adapters; 423 GFLOPs,SAM ViT-H + Mamba,352,dutta2025sammamba
+SAM-MaGuP,Dutta et al.,MICCAI 2025,same,0.947,0.953,0.859,0.854,0.927,0.880,103,SAM-MaGuP pdf p7-8 Tables 1-2,SAM-based; 200 epochs; 431 GFLOPs,SAM + Mamba,352,dutta2025samagup
+ASPS (ViT-H),Li et al.,MICCAI 2024,same,0.920,0.951,0.799,0.861,0.919,0.860,,ASPS pdf p7 Table 1,SAM ViT-H at 1024 px + MSCAN-L CNN branch,SAM ViT-H + MSCAN-L,1024,li2024asps
+ASPS (ViT-B),Li et al.,MICCAI 2024,same,0.914,0.950,0.792,0.856,0.914,0.854,,ASPS pdf p7 Table 1,SAM ViT-B at 1024 px + CNN branch,SAM ViT-B + CNN,1024,li2024asps
+CMFDNet,Jiang et al.,ICONIP 2025,same,0.917,0.934,0.831,0.819,0.906,0.852,,CMFDNet pdf p9 Table 1; publisher correction concerns Fig. 6 only,values given in %; EndoScene = CVC-300,VMamba-Tiny,224,jiang2025cmfdnet
+Multi-feature fusion PVT,Wang et al.,ESWA 2025,same,0.915,0.931,0.825,0.821,0.897,0.848,,eswa.2025.127558 pdf p8 Tables 1-5,PVT + CNN hybrid; val = random 20% of train,PVT + CNN,352,wang2025eswa127558
+F2ECF-Net,Liu et al.,Mach. Learn. Sci. Technol. 2026,same,0.922,0.949,0.810,0.786,0.897,0.831,,F2ECF-Net pdf Tables 2-4 (text p15-16),fuzzy dual-branch,PVTv2 + fuzzy fusion,384,liu2026f2ecf
+PraNet + Polyp-DiFoM,(Polyp-DiFoM),WACV 2026,same,0.912,0.953,0.753,0.730,0.900,0.794,31.4,Polyp-DiFoM pdf p6 Tables 1-2,distillation from foundation models,Res2Net-50 (student),352,difom2025
+EMCADNet + Polyp-DiFoM,(Polyp-DiFoM),WACV 2026,same,0.909,0.958,0.776,0.759,0.889,0.808,27.2,Polyp-DiFoM pdf p6 Tables 1-2,distillation from foundation models,EMCAD (student),352,difom2025
+MMCC-Net,(MMCC-Net),Alex. Eng. J. 2024,approx,,,0.825,0.804,0.913,0.847,1.4,MMCC-Net pdf p24 Table 4,own 90/10 split of Kvasir+ClinicDB; mean of 10 runs,own CNN,352,manan2024mmccnet
+BGD-SF,Paul et al.,2026,differs,,,0.781,0.773,0.903,0.819,,BGD-SF pdf Table 5 / Table 7,trained on full Kvasir 1000 + ClinicDB 612 (test images in training); preprint withdrawn 2026-11-21,,,
+EMCAD,Rahman et al.,CVPR 2024,differs,,,,,,,,EMCAD pdf p6 Table 1,EXCLUDED: 80:10:10 split per dataset,,,
+DEMF-Net,Cao et al.,BSPC 2024,differs,,,,,,,,DEMF-Net pdf p7-8 Tables 3-4,EXCLUDED: per-dataset 90/10 training splits,,,
